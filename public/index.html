@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Internal access requests for Scraping.ma." />
+    <title>Scraping.ma — Internal access</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="site-header">
+        <span class="internal-label">Internal application</span>
+      </header>
+
+      <section class="content">
+        <div class="intro">
+          <p class="notice">Private access only</p>
+          <h1>This application is not available to the public.</h1>
+          <p>Scraping.ma is an internal workspace. Request access below and our team will review your request.</p>
+        </div>
+
+        <form id="access-request-form" class="access-form">
+          <div class="field-row">
+            <label for="firstName">First name<input id="firstName" name="firstName" type="text" autocomplete="given-name" required /></label>
+            <label for="lastName">Last name<input id="lastName" name="lastName" type="text" autocomplete="family-name" required /></label>
+          </div>
+          <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
+          <label for="whatsapp">WhatsApp number<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+212 6 00 00 00 00" pattern="\+[1-9][0-9\s().-]{7,20}" title="Enter an international WhatsApp number, starting with +." required /><span class="field-help">Use international format, for example +212 6 00 00 00 00.</span></label>
+          <label class="honeypot" aria-hidden="true" for="company">Company<input id="company" name="company" type="text" tabindex="-1" autocomplete="off" /></label>
+          <button class="button" type="submit">Request access <span aria-hidden="true">→</span></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <script src="/script.js"></script>
+  </body>
+</html>
