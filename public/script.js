@@ -8,9 +8,9 @@ form?.addEventListener("submit", async (event) => {
   const whatsapp = data.get("whatsapp").trim().replace(/[\s().-]/g, "");
 
   if (data.get("company")) return;
-  if (!/^\+[1-9]\d{7,14}$/.test(whatsapp)) {
+  if (!/^0[67]\d{8}$/.test(whatsapp)) {
     status.className = "form-status is-error";
-    status.textContent = "Enter a valid international WhatsApp number starting with +.";
+    status.textContent = "Enter a valid WhatsApp number starting with 06 or 07.";
     form.elements.whatsapp.focus();
     return;
   }

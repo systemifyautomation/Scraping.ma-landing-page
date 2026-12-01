@@ -7,7 +7,7 @@ This is a Cloudflare Worker with static assets. It displays an internal-only acc
 1. Install dependencies with `npm install`.
 2. Copy `.dev.vars.example` to `.dev.vars`.
 3. Replace both placeholder values in `.dev.vars` with your n8n webhook URL and a long random secret.
-4. Configure the n8n Webhook node to require the same value from the `X-N8N-Webhook-Secret` request header.
+4. Configure the n8n Webhook node to require the same value from the `X-Cliniqpro-Webhook-Secret` request header.
 5. Run `npm run dev`.
 
 `.dev.vars` is ignored by Git. Never put real credentials in `wrangler.jsonc`, the front-end JavaScript, or a committed file.

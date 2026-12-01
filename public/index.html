@@ -9,13 +9,8 @@
   </head>
   <body>
     <main class="page">
-      <header class="site-header">
-        <span class="internal-label">Internal application</span>
-      </header>
-
       <section class="content">
         <div class="intro">
-          <p class="notice">Private access only</p>
           <h1>This application is not available to the public.</h1>
           <p>Scraping.ma is an internal workspace. Request access below and our team will review your request.</p>
         </div>
@@ -26,7 +21,7 @@
             <label for="lastName">Last name<input id="lastName" name="lastName" type="text" autocomplete="family-name" required /></label>
           </div>
           <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" required /></label>
-          <label for="whatsapp">WhatsApp number<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+212 6 00 00 00 00" pattern="\+[1-9][0-9\s().-]{7,20}" title="Enter an international WhatsApp number, starting with +." required /><span class="field-help">Use international format, for example +212 6 00 00 00 00.</span></label>
+          <label for="whatsapp">WhatsApp number<input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="06 00 00 00 00" pattern="0[67][0-9\s().-]{8,20}" title="Enter a Moroccan number starting with 06 or 07." required /><span class="field-help">Use a Moroccan number starting with 06 or 07.</span></label>
           <label class="honeypot" aria-hidden="true" for="company">Company<input id="company" name="company" type="text" tabindex="-1" autocomplete="off" /></label>
           <button class="button" type="submit">Request access <span aria-hidden="true">→</span></button>
           <p id="form-status" class="form-status" role="status" aria-live="polite"></p>

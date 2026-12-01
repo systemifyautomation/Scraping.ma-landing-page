@@ -24,13 +24,13 @@ export default {
       if (!firstName || !lastName || !email || !whatsapp) return json({ error: "Please complete every field." }, 400);
       if (firstName.length > 100 || lastName.length > 100 || email.length > 254 || whatsapp.length > 40) return json({ error: "One or more fields are too long." }, 400);
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "Enter a valid email address." }, 400);
-      if (!/^\+[1-9]\d{7,14}$/.test(whatsapp)) return json({ error: "Enter a valid international WhatsApp number starting with +." }, 400);
+      if (!/^0[67]\d{8}$/.test(whatsapp)) return json({ error: "Enter a valid WhatsApp number starting with 06 or 07." }, 400);
 
       const webhookResponse = await fetch(env.N8N_WEBHOOK_URL, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "X-N8N-Webhook-Secret": env.N8N_WEBHOOK_SECRET,
+          "X-Cliniqpro-Webhook-Secret": env.N8N_WEBHOOK_SECRET,
         },
         body: JSON.stringify({ firstName, lastName, email, whatsapp, submittedAt: new Date().toISOString() }),
       });
